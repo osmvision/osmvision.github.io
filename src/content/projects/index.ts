@@ -1,7 +1,6 @@
 import type { Locale } from "../../i18n/types";
 
-//export const projectIds = ["cubewar", "quibbo", "sharkie", "particles", "pokedex"];
-export const projectIds = ["streakon", "cubewar", "quibbo", "sharkie", "pokedex"];
+export const projectIds = ["cma-cgm", "rag-reranking", "station-meteo", "traitement-signal", "coffre-fort", "bdd-agence", "site-php-crud"];
 
 function simplifyModules(glob: Record<string, any>) {
   const result: Record<string, any> = {};
@@ -13,6 +12,6 @@ function simplifyModules(glob: Record<string, any>) {
 }
 
 export const projectModules = {
-  de: simplifyModules(import.meta.glob("./de/*.ts", { eager: true })),
+  fr: simplifyModules(import.meta.glob("./fr/*.ts", { eager: true })),
   en: simplifyModules(import.meta.glob("./en/*.ts", { eager: true })),
 } as const satisfies Record<Locale, Record<string, any>>;

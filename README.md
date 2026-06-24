@@ -1,6 +1,7 @@
-# Portfolio (2025)
+# Portfolio — Oussama Abid
 
-Personal portfolio site: project case studies, lightweight 3D and shader demos, bilingual copy (English and German).
+Portfolio personnel d'**Oussama Abid**, étudiant ingénieur en **IA / Data Science** (recherche d'une alternance).
+Site bilingue **Français / Anglais** avec vitrine de projets en cas d'études, démos 3D / shaders légères.
 
 Built with **Vue 3**, **TypeScript**, and **Vite**. Motion via **GSAP** and **Lenis**, 3D via **three.js**, audio via **Howler**. GLSL is compiled through **vite-plugin-glsl**.
 
@@ -15,9 +16,11 @@ Built with **Vue 3**, **TypeScript**, and **Vite**. Motion via **GSAP** and **Le
 
 ## Content
 
-- **Projects**: `src/content/projects/{en,de}/<slug>.ts` — copy, tags, media, links. Slugs must align with `projectIds` in `src/content/projects/index.ts`.
-- **Previews / listing**: `src/content/projects/previews/`.
-- **Tags**: variants and labels live in `src/components/tagVariants.ts` (used by `Tag.vue` and content types).
+- **Projets** : `src/content/projects/{en,fr}/<slug>.ts` — textes, tags, médias, liens. Les slugs doivent correspondre à `projectIds` dans `src/content/projects/index.ts`.
+- **Previews / listing** : `src/content/projects/previews/`.
+- **Tags** : variantes et libellés dans `src/components/tagVariants.ts` (couleurs dans `Tag.vue`).
+- **Textes (i18n)** : `src/i18n/messages/namespaces/common/{fr,en}.json`.
+- **Visuels des projets** : voir [`MEDIA.md`](./MEDIA.md) pour savoir où déposer tes images.
 
 ## Stack (high level)
 
@@ -27,7 +30,8 @@ Built with **Vue 3**, **TypeScript**, and **Vite**. Motion via **GSAP** and **Le
 
 ## Credits & Attribution
 
-This project was created and designed by David Heckhoff.
+This portfolio is **adapted by Oussama Abid** from the open-source portfolio template
+**originally created and designed by David Heckhoff**.
 
 If you use this project or substantial parts of its source code as a base for your own portfolio or work, attribution must be preserved.
 

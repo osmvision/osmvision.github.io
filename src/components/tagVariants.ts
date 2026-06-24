@@ -1,4 +1,5 @@
 export type TagVariant =
+  // generic / web (kept from base template)
   | "three"
   | "websockets"
   | "react"
@@ -12,7 +13,23 @@ export type TagVariant =
   | "kubernetes"
   | "postgresql"
   | "ogl"
-  | "glsl";
+  | "glsl"
+  // AI / Data Science
+  | "python"
+  | "ml"
+  | "nlp"
+  | "llm"
+  | "rag"
+  | "dsp"
+  // embedded / systems
+  | "cpp"
+  | "arduino"
+  | "raspberrypi"
+  | "linux"
+  // databases / backend
+  | "sqlserver"
+  | "mysql"
+  | "php";
 
 export const tagLabels = {
   three: "Three.js",
@@ -29,4 +46,17 @@ export const tagLabels = {
   postgresql: "PostgreSQL",
   ogl: "OGL.js",
   glsl: "GLSL",
+  python: "Python",
+  ml: "Machine Learning",
+  nlp: "NLP",
+  llm: "LLM",
+  rag: "RAG",
+  dsp: "ASK/FSK",
+  cpp: "C++",
+  arduino: "Arduino",
+  raspberrypi: "Raspberry Pi",
+  linux: "Linux",
+  sqlserver: "SQL Server",
+  mysql: "MySQL",
+  php: "PHP",
 } as const satisfies Record<TagVariant, string>;

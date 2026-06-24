@@ -91,6 +91,71 @@ const classes = computed(() => ["tag", `tag-variant-${props.variant}`]);
       background-color: #95630e;
       color: white;
     }
+
+    &-python {
+      background-color: #3776ab;
+      color: white;
+    }
+
+    &-ml {
+      background-color: #ee6c4d;
+      color: #2b0f06;
+    }
+
+    &-nlp {
+      background-color: #6f42c1;
+      color: white;
+    }
+
+    &-llm {
+      background-color: #10a37f;
+      color: white;
+    }
+
+    &-rag {
+      background-color: #0d9488;
+      color: white;
+    }
+
+    &-dsp {
+      background-color: #8b5cf6;
+      color: white;
+    }
+
+    &-cpp {
+      background-color: #00599c;
+      color: white;
+    }
+
+    &-arduino {
+      background-color: #00979d;
+      color: white;
+    }
+
+    &-raspberrypi {
+      background-color: #c51a4a;
+      color: white;
+    }
+
+    &-linux {
+      background-color: #1d1d1f;
+      color: white;
+    }
+
+    &-sqlserver {
+      background-color: #a4151b;
+      color: white;
+    }
+
+    &-mysql {
+      background-color: #00758f;
+      color: white;
+    }
+
+    &-php {
+      background-color: #6c78af;
+      color: white;
+    }
   }
 }
 </style>

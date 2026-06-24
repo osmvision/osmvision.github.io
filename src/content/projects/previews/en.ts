@@ -1,47 +1,54 @@
-import thumbnailCubeWar from "../../../assets/thumbnails/cubewar.webp";
-import thumbnailQuibbo from "../../../assets/thumbnails/quibbo.webp";
-//import thumbnailParticles from "../../../assets/thumbnails/particles.webp";
-import thumbnailPokedex from "../../../assets/thumbnails/pokedex.webp";
-import thumbnailSharkie from "../../../assets/thumbnails/sharkie.webp";
-import thumbnailStreakon from "../../../assets/thumbnails/streakon.webp";
+import thumbnailCma from "../../../assets/thumbnails/cma-cgm.webp";
+import thumbnailRag from "../../../assets/thumbnails/rag-reranking.webp";
+import thumbnailMeteo from "../../../assets/thumbnails/station-meteo.webp";
+import thumbnailSignal from "../../../assets/thumbnails/traitement-signal.webp";
+import thumbnailSafe from "../../../assets/thumbnails/coffre-fort.webp";
+import thumbnailDb from "../../../assets/thumbnails/bdd-agence.webp";
+import thumbnailPhp from "../../../assets/thumbnails/site-php-crud.webp";
 
 import type { ProjectPreview } from "../../types";
 
 export default [
   {
-    title: "StreakOn",
-    slug: "streakon",
-    thumbnail: thumbnailStreakon,
-    description: "Social habit tracking app",
+    title: "CMA CGM",
+    slug: "cma-cgm",
+    thumbnail: thumbnailCma,
+    description: "AI / ML internship · maritime logistics",
   },
   {
-    title: "CubeWar",
-    slug: "cubewar",
-    thumbnail: thumbnailCubeWar,
-    description: "Multiplayer strategy game",
+    title: "RAG Reranking",
+    slug: "rag-reranking",
+    thumbnail: thumbnailRag,
+    description: "Reranking for two-stage RAG",
   },
   {
-    title: "Quibbo",
-    slug: "quibbo",
-    thumbnail: thumbnailQuibbo,
-    description: "Multiplayer gaming platform",
+    title: "Connected Weather Station",
+    slug: "station-meteo",
+    thumbnail: thumbnailMeteo,
+    description: "Raspberry Pi & BME280 sensor",
   },
   {
-    title: "Sharkie",
-    slug: "sharkie",
-    thumbnail: thumbnailSharkie,
-    description: "2D adventure game",
+    title: "Signal Processing",
+    slug: "traitement-signal",
+    thumbnail: thumbnailSignal,
+    description: "ASK / FSK modulation in Python",
   },
-  /**  {
-    title: "WebGL Particles",
-    slug: "particles",
-    thumbnail: thumbnailParticles,
-    description: "Dynamic 3D particles",
-  }, */
   {
-    title: "Pokédex",
-    slug: "pokedex",
-    thumbnail: thumbnailPokedex,
-    description: "Open-source learning project",
+    title: "Arduino Safe",
+    slug: "coffre-fort",
+    thumbnail: thumbnailSafe,
+    description: "Code-based electronic safe",
+  },
+  {
+    title: "Agency Database",
+    slug: "bdd-agence",
+    thumbnail: thumbnailDb,
+    description: "Relational design on SQL Server",
+  },
+  {
+    title: "PHP CRUD Website",
+    slug: "site-php-crud",
+    thumbnail: thumbnailPhp,
+    description: "Full CRUD app with admin area",
   },
 ] as const satisfies ProjectPreview[];

@@ -1,4 +1,4 @@
 export const previews = {
-  de: () => import("./de"),
+  fr: () => import("./fr"),
   en: () => import("./en"),
 };

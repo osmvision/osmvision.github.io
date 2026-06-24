@@ -107,23 +107,23 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
 };
 
 const SERVICES_EN = [
-  { name: "Three.js & WebGL" },
-  { name: "Node.js & WebSockets" },
-  { name: "React & Vue" },
-  { name: "Kubernetes & Redis" },
-  { name: "Real-time Multiplayer" },
+  { name: "Machine Learning" },
+  { name: "Python & Data Science" },
+  { name: "NLP, LLM & RAG" },
+  { name: "Speech-to-Text" },
+  { name: "Full-Stack (React / .NET)" },
 ] as const satisfies { name: string }[];
 
-const SERVICES_DE = [
-  { name: "Three.js & WebGL" },
-  { name: "Node.js & WebSockets" },
-  { name: "React & Vue" },
-  { name: "Kubernetes & Redis" },
-  { name: "Echtzeit-Mehrspieler" },
+const SERVICES_FR = [
+  { name: "Machine Learning" },
+  { name: "Python & Data Science" },
+  { name: "NLP, LLM & RAG" },
+  { name: "Speech-to-Text" },
+  { name: "Full-Stack (React / .NET)" },
 ] as const satisfies { name: string }[];
 
 const services = computed(() => {
-  return locale.value === "en" ? SERVICES_EN : SERVICES_DE;
+  return locale.value === "en" ? SERVICES_EN : SERVICES_FR;
 });
 </script>
 
