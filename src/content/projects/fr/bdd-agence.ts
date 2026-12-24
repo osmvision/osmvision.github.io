@@ -1,20 +1,29 @@
-import dbImage0 from "../../../assets/images/projects/bdd-agence/bdd-agence-0.webp";
+import image0 from "../../../assets/images/projects/bdd-agence/bdd-agence-0.webp";
 
 import type { ProjectContent } from "../../types";
 
 export default {
   title: "Base de Données Agence",
   theme: "dark",
-  tags: ["sqlserver"],
+  tags: ["sqlserver", "uml"],
   videoBorder: false,
   description:
-    "La conception complète d'une base de données relationnelle pour une agence : modélisation entité-association, schéma normalisé et requêtes SQL avancées (jointures, agrégations, vues) mises en œuvre sur SQL Server.",
+    "La conception complète d’une base de données relationnelle pour une agence immobilière : le modèle, les tables normalisées et les requêtes SQL qui répondent aux questions de l’agence.",
   components: [
     {
       type: "text",
       props: {
-        title: "Vue d'ensemble",
-        text: "Du besoin à la base opérationnelle : le modèle de données est conçu, normalisé puis interrogé pour répondre à des questions métier concrètes.",
+        title: "Contexte",
+        text: "Un projet d’école qui part du métier et arrive dans SQL Server. Le modèle relie les logements et les garages à leur adresse, aux propriétaires, aux clients, aux visites et aux transactions.",
+      },
+    },
+    {
+      type: "media",
+      props: {
+        type: "image",
+        src: image0,
+        alt: "Modèle entité-association de l’agence",
+        caption: "Les entités et les associations du modèle",
       },
     },
     {
@@ -22,21 +31,11 @@ export default {
       props: {
         title: "Points clés",
         items: [
-          "Modélisation entité-association",
-          "Schéma relationnel normalisé",
-          "SQL avancé : jointures, agrégations, vues",
-          "Contraintes et intégrité référentielle",
-          "Mise en œuvre sur Microsoft SQL Server",
+          "Modèle entité-association, puis tables normalisées",
+          "Clés et contraintes qui gardent les données cohérentes",
+          "Jointures, agrégations et vues",
+          "Réalisée sur Microsoft SQL Server",
         ],
-      },
-    },
-    {
-      type: "media",
-      props: {
-        type: "image",
-        src: dbImage0,
-        alt: "Schéma de base de données relationnelle",
-        caption: "Modèle entité-association et requêtes avancées",
       },
     },
   ],

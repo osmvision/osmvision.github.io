@@ -29,7 +29,12 @@ export type TagVariant =
   // databases / backend
   | "sqlserver"
   | "mysql"
-  | "php";
+  | "php"
+  // languages / tools
+  | "rust"
+  | "wasm"
+  | "data"
+  | "uml";
 
 export const tagLabels = {
   three: "Three.js",
@@ -59,4 +64,8 @@ export const tagLabels = {
   sqlserver: "SQL Server",
   mysql: "MySQL",
   php: "PHP",
+  rust: "Rust",
+  wasm: "WebAssembly",
+  data: "Data Analysis",
+  uml: "UML / Merise",
 } as const satisfies Record<TagVariant, string>;

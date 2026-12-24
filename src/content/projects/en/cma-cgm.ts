@@ -1,42 +1,48 @@
-import cmaImage0 from "../../../assets/images/projects/cma-cgm/cma-cgm-0.webp";
+import image1 from "../../../assets/images/projects/cma-cgm/cma-cgm-1-en.webp";
 
 import type { ProjectContent } from "../../types";
 
 export default {
   title: "CMA CGM",
   theme: "dark",
-  tags: ["python", "ml", "nlp"],
+  tags: ["python", "llm", "rag", "nlp"],
   videoBorder: false,
   description:
-    "AI / Machine Learning internship at CMA CGM (Marseille). Designed machine learning models, handled data processing and integrated AI solutions within an international maritime logistics context.",
+    "A 14-week AI / Machine Learning internship at CMA CGM in Marseille, from April to July 2026. I studied how language models can answer questions from a company’s own documents.",
   components: [
     {
       type: "text",
       props: {
         title: "Context",
-        text: "A 14-week internship inside one of the world's largest shipping and logistics groups, applying machine learning and data engineering to real operational constraints.",
-      },
-    },
-    {
-      type: "list",
-      props: {
-        title: "What I worked on",
-        items: [
-          "Designing machine learning models",
-          "Data processing and feature engineering",
-          "Integrating AI solutions into existing systems",
-          "Working on textual and operational data (NLP)",
-          "Python data science stack",
-        ],
+        text: "A language model knows a lot in general and nothing about a company’s documents. My work was about closing that gap: find the right passages first, then let the model write the answer.",
       },
     },
     {
       type: "media",
       props: {
         type: "image",
-        src: cmaImage0,
-        alt: "Machine learning pipeline for maritime logistics",
-        caption: "ML pipeline · maritime logistics",
+        src: image1,
+        alt: "Question, search, reranking, language model",
+        caption: "How a question finds its answer in the documents",
+      },
+    },
+    {
+      type: "list",
+      props: {
+        title: "What I studied",
+        items: [
+          "Graph RAG: finding answers through the links between documents",
+          "Reranking: sorting search results before the model reads them",
+          "Small language models: faster and cheaper on narrow tasks",
+          "Speech to text with Whisper",
+        ],
+      },
+    },
+    {
+      type: "text",
+      props: {
+        title: "What I took from it",
+        text: "A bigger model is not always the answer. Sorting the search results well, or using a small model on a narrow task, can matter more.",
       },
     },
   ],

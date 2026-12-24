@@ -1,4 +1,4 @@
-import signalImage0 from "../../../assets/images/projects/traitement-signal/traitement-signal-0.webp";
+import image0 from "../../../assets/images/projects/traitement-signal/traitement-signal-0-fr.webp";
 
 import type { ProjectContent } from "../../types";
 
@@ -8,35 +8,35 @@ export default {
   tags: ["python", "dsp"],
   videoBorder: false,
   description:
-    "Un projet de traitement numérique du signal qui transmet un message texte sur un canal simulé : l'ASCII est codé en binaire, un codage de ligne Manchester est appliqué, puis le signal est modulé en ASK / FSK, transmis, démodulé et décodé jusqu'au message d'origine.",
+    "Envoyer un message texte sous forme d’onde, puis le relire. Le projet reconstruit en Python chaque étape d’une transmission numérique : codage, modulation, démodulation et décodage.",
   components: [
     {
       type: "text",
       props: {
-        title: "Concept",
-        text: "La chaîne complète de transmission numérique est implémentée étape par étape, rendant chaque phase — codage source, codage de ligne, modulation et démodulation — observable et vérifiable.",
-      },
-    },
-    {
-      type: "list",
-      props: {
-        title: "Chaîne de traitement",
-        items: [
-          "Codage source ASCII vers binaire",
-          "Codage de ligne Manchester",
-          "Modulation ASK et FSK",
-          "Démodulation et récupération du message",
-          "Implémenté et visualisé en Python",
-        ],
+        title: "Contexte",
+        text: "Un câble ou une liaison radio transporte des ondes, pas des lettres. Ce projet d’école montre, étape par étape, comment un message survit au trajet.",
       },
     },
     {
       type: "media",
       props: {
         type: "image",
-        src: signalImage0,
-        alt: "Signal modulé ASK / FSK",
-        caption: "De l'ASCII à un signal modulé ASK / FSK",
+        src: image0,
+        alt: "Cinq tracés : bits, codage Manchester, ASK, FSK et signal bruité",
+        caption: "Illustration : le début du message « Oz » à chaque étape",
+      },
+    },
+    {
+      type: "list",
+      props: {
+        title: "Les étapes",
+        items: [
+          "ASCII : chaque lettre devient huit bits",
+          "Manchester : chaque bit contient un changement de niveau, ce qui synchronise les deux côtés",
+          "ASK : le bit change la hauteur de l’onde",
+          "FSK : le bit change sa fréquence",
+          "Démodulation : le récepteur retrouve les bits, puis le texte",
+        ],
       },
     },
   ],

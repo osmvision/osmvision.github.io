@@ -1,4 +1,4 @@
-import phpImage0 from "../../../assets/images/projects/site-php-crud/site-php-crud-0.webp";
+import image0 from "../../../assets/images/projects/site-php-crud/site-php-crud-0-en.webp";
 
 import type { ProjectContent } from "../../types";
 
@@ -7,15 +7,23 @@ export default {
   theme: "light",
   tags: ["php", "mysql"],
   videoBorder: false,
-  source: "https://github.com/osmvision/vide-grenier",
   description:
-    "A full CRUD web application built with PHP & MySQL, featuring a secured administrator area: create, read, update and delete records, user authentication and a custom theme.",
+    "A complete web application in PHP and MySQL, with a secured administrator area to create, edit and delete content.",
   components: [
     {
       type: "text",
       props: {
-        title: "Overview",
-        text: "A classic full-stack web app built from scratch in PHP: a relational MySQL backend, server-side logic and a protected admin dashboard to manage the content.",
+        title: "Context",
+        text: "A school project with a free choice of theme. The goal was to write the whole path by hand, from the form to the database, without relying on a ready-made admin tool.",
+      },
+    },
+    {
+      type: "media",
+      props: {
+        type: "image",
+        src: image0,
+        alt: "Visitor, admin login, PHP, MySQL",
+        caption: "Visitors read, only the administrator changes",
       },
     },
     {
@@ -23,21 +31,11 @@ export default {
       props: {
         title: "Highlights",
         items: [
-          "Complete CRUD on the records",
-          "Secured administrator area with authentication",
-          "MySQL relational database",
-          "Server-side logic in PHP",
+          "Create, read, update and delete records",
+          "Login required for the administrator area",
+          "Relational MySQL database",
           "Custom front-end theme",
         ],
-      },
-    },
-    {
-      type: "media",
-      props: {
-        type: "image",
-        src: phpImage0,
-        alt: "PHP CRUD application interface",
-        caption: "CRUD interface and secured admin area",
       },
     },
   ],

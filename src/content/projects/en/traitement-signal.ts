@@ -1,4 +1,4 @@
-import signalImage0 from "../../../assets/images/projects/traitement-signal/traitement-signal-0.webp";
+import image0 from "../../../assets/images/projects/traitement-signal/traitement-signal-0-en.webp";
 
 import type { ProjectContent } from "../../types";
 
@@ -8,35 +8,35 @@ export default {
   tags: ["python", "dsp"],
   videoBorder: false,
   description:
-    "A digital signal processing project that transmits a text message over a simulated channel: ASCII is encoded into binary, Manchester line coding is applied, then the signal is modulated with ASK / FSK, transmitted, demodulated and decoded back to the original message.",
+    "Sending a text message as a wave, then reading it back. The project rebuilds each step of a digital transmission in Python: encoding, modulation, demodulation and decoding.",
   components: [
     {
       type: "text",
       props: {
-        title: "Concept",
-        text: "The full chain of digital transmission is implemented step by step, making each stage — source coding, line coding, modulation and demodulation — observable and verifiable.",
-      },
-    },
-    {
-      type: "list",
-      props: {
-        title: "Processing chain",
-        items: [
-          "ASCII to binary source encoding",
-          "Manchester line coding",
-          "ASK and FSK modulation",
-          "Demodulation and message recovery",
-          "Implemented and visualised in Python",
-        ],
+        title: "Context",
+        text: "A cable or a radio link carries waves, not letters. This school project shows how a message survives the trip, one step at a time.",
       },
     },
     {
       type: "media",
       props: {
         type: "image",
-        src: signalImage0,
-        alt: "ASK / FSK modulated signal",
-        caption: "From ASCII to a modulated ASK / FSK waveform",
+        src: image0,
+        alt: "Five plots: bits, Manchester coding, ASK, FSK and a noisy signal",
+        caption: "Illustration: the start of the message “Oz” at each step",
+      },
+    },
+    {
+      type: "list",
+      props: {
+        title: "The steps",
+        items: [
+          "ASCII: each letter becomes eight bits",
+          "Manchester: every bit contains a change of level, which keeps both sides in step",
+          "ASK: the bit changes the height of the wave",
+          "FSK: the bit changes its frequency",
+          "Demodulation: the receiver recovers the bits, then the text",
+        ],
       },
     },
   ],

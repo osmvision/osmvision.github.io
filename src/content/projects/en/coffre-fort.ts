@@ -1,4 +1,5 @@
-import safeImage0 from "../../../assets/images/projects/coffre-fort/coffre-fort-0.webp";
+import image1 from "../../../assets/images/projects/coffre-fort/coffre-fort-1-en.webp";
+import image0 from "../../../assets/images/projects/coffre-fort/coffre-fort-0.webp";
 
 import type { ProjectContent } from "../../types";
 
@@ -8,35 +9,44 @@ export default {
   tags: ["arduino", "cpp"],
   videoBorder: false,
   description:
-    "An electronic safe powered by Arduino. Access is granted through a secret code, with a complete electronic circuit — keypad input, a servo-driven lock and visual / audio feedback — controlling the locking mechanism.",
+    "An electronic safe driven by an Arduino. The right code on the keypad turns a servo motor and opens the lock; lights and a buzzer confirm or refuse.",
   components: [
     {
       type: "text",
       props: {
-        title: "Overview",
-        text: "A hands-on embedded project combining electronics and C++ firmware: reading user input, validating a code and driving actuators in real time.",
-      },
-    },
-    {
-      type: "list",
-      props: {
-        title: "Highlights",
-        items: [
-          "Code-based authentication on a keypad",
-          "Servo-driven locking mechanism",
-          "LED and buzzer feedback",
-          "Complete wired electronic circuit",
-          "Firmware written in C++ for Arduino",
-        ],
+        title: "Context",
+        text: "A school project where the code meets real parts: every wire, key press and motor movement has to work together on the same circuit.",
       },
     },
     {
       type: "media",
       props: {
         type: "image",
-        src: safeImage0,
-        alt: "Arduino safe with its electronic circuit",
-        caption: "Code authentication and locking circuit",
+        src: image1,
+        alt: "Keypad, Arduino, servo lock, lights and buzzer",
+        caption: "What happens when a code is typed",
+      },
+    },
+    {
+      type: "media",
+      props: {
+        type: "image",
+        src: image0,
+        alt: "Arduino, keypad, LCD screen and servo motor on a breadboard",
+        caption: "Keypad, screen and servo-driven lock",
+      },
+    },
+    {
+      type: "list",
+      props: {
+        title: "How it works",
+        items: [
+          "The keypad sends each key to the Arduino",
+          "The program compares the code with the secret one",
+          "A servo motor moves the lock",
+          "LEDs and a buzzer give the answer",
+          "Firmware written in C++",
+        ],
       },
     },
   ],

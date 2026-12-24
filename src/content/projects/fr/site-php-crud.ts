@@ -1,4 +1,4 @@
-import phpImage0 from "../../../assets/images/projects/site-php-crud/site-php-crud-0.webp";
+import image0 from "../../../assets/images/projects/site-php-crud/site-php-crud-0-fr.webp";
 
 import type { ProjectContent } from "../../types";
 
@@ -7,15 +7,23 @@ export default {
   theme: "light",
   tags: ["php", "mysql"],
   videoBorder: false,
-  source: "https://github.com/osmvision/vide-grenier",
   description:
-    "Une application web CRUD complète développée en PHP & MySQL, avec un espace administrateur sécurisé : création, lecture, mise à jour et suppression des enregistrements, authentification et thème personnalisé.",
+    "Une application web complète en PHP et MySQL, avec un espace administrateur sécurisé pour créer, modifier et supprimer le contenu.",
   components: [
     {
       type: "text",
       props: {
-        title: "Vue d'ensemble",
-        text: "Une application web full-stack classique développée de zéro en PHP : un back-end relationnel MySQL, une logique côté serveur et un tableau de bord administrateur protégé pour gérer le contenu.",
+        title: "Contexte",
+        text: "Un projet d’école au thème libre. Le but : écrire soi-même tout le parcours, du formulaire à la base de données, sans outil d’administration tout prêt.",
+      },
+    },
+    {
+      type: "media",
+      props: {
+        type: "image",
+        src: image0,
+        alt: "Visiteur, connexion admin, PHP, MySQL",
+        caption: "Les visiteurs lisent, seul l’administrateur modifie",
       },
     },
     {
@@ -23,21 +31,11 @@ export default {
       props: {
         title: "Points clés",
         items: [
-          "CRUD complet sur les enregistrements",
-          "Espace administrateur sécurisé avec authentification",
+          "Créer, lire, modifier et supprimer des enregistrements",
+          "Connexion obligatoire pour l’espace administrateur",
           "Base de données relationnelle MySQL",
-          "Logique côté serveur en PHP",
           "Thème front-end personnalisé",
         ],
-      },
-    },
-    {
-      type: "media",
-      props: {
-        type: "image",
-        src: phpImage0,
-        alt: "Interface de l'application PHP CRUD",
-        caption: "Interface CRUD et espace administrateur sécurisé",
       },
     },
   ],

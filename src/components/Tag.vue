@@ -156,6 +156,26 @@ const classes = computed(() => ["tag", `tag-variant-${props.variant}`]);
       background-color: #6c78af;
       color: white;
     }
+
+    &-rust {
+      background-color: #a03a0b;
+      color: white;
+    }
+
+    &-wasm {
+      background-color: #5b45c9;
+      color: white;
+    }
+
+    &-data {
+      background-color: #1f6f54;
+      color: white;
+    }
+
+    &-uml {
+      background-color: #4a5568;
+      color: white;
+    }
   }
 }
 </style>

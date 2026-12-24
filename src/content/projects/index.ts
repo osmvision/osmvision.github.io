@@ -1,6 +1,17 @@
 import type { Locale } from "../../i18n/types";
 
-export const projectIds = ["cma-cgm", "rag-reranking", "station-meteo", "traitement-signal", "coffre-fort", "bdd-agence", "site-php-crud"];
+export const projectIds = [
+  "corner-to-coast",
+  "ceva",
+  "cma-cgm",
+  "station-embarquee",
+  "station-meteo",
+  "traitement-signal",
+  "coffre-fort",
+  "bdd-agence",
+  "site-php-crud",
+  "rag-reranking",
+];
 
 function simplifyModules(glob: Record<string, any>) {
   const result: Record<string, any> = {};

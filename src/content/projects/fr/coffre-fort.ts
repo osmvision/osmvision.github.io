@@ -1,4 +1,5 @@
-import safeImage0 from "../../../assets/images/projects/coffre-fort/coffre-fort-0.webp";
+import image1 from "../../../assets/images/projects/coffre-fort/coffre-fort-1-fr.webp";
+import image0 from "../../../assets/images/projects/coffre-fort/coffre-fort-0.webp";
 
 import type { ProjectContent } from "../../types";
 
@@ -8,35 +9,44 @@ export default {
   tags: ["arduino", "cpp"],
   videoBorder: false,
   description:
-    "Un coffre-fort électronique piloté par Arduino. L'accès est autorisé par un code secret, avec un circuit électronique complet — saisie sur clavier, verrou commandé par servomoteur et retour visuel / sonore — qui contrôle le mécanisme de verrouillage.",
+    "Un coffre-fort électronique piloté par un Arduino. Le bon code sur le clavier actionne un servomoteur et ouvre le verrou ; des voyants et un buzzer confirment ou refusent.",
   components: [
     {
       type: "text",
       props: {
-        title: "Vue d'ensemble",
-        text: "Un projet embarqué concret mêlant électronique et firmware C++ : lecture de la saisie utilisateur, validation d'un code et commande des actionneurs en temps réel.",
-      },
-    },
-    {
-      type: "list",
-      props: {
-        title: "Points clés",
-        items: [
-          "Authentification par code sur clavier",
-          "Mécanisme de verrouillage par servomoteur",
-          "Retour LED et buzzer",
-          "Circuit électronique câblé complet",
-          "Firmware écrit en C++ pour Arduino",
-        ],
+        title: "Contexte",
+        text: "Un projet d’école où le code rencontre de vrais composants : chaque fil, chaque touche et chaque mouvement du moteur doivent fonctionner ensemble sur le même circuit.",
       },
     },
     {
       type: "media",
       props: {
         type: "image",
-        src: safeImage0,
-        alt: "Coffre-fort Arduino et son circuit électronique",
-        caption: "Authentification par code et circuit de verrouillage",
+        src: image1,
+        alt: "Clavier, Arduino, verrou à servomoteur, voyants et buzzer",
+        caption: "Ce qui se passe quand on tape un code",
+      },
+    },
+    {
+      type: "media",
+      props: {
+        type: "image",
+        src: image0,
+        alt: "Arduino, clavier, écran LCD et servomoteur sur une plaque d’essai",
+        caption: "Clavier, écran et verrou à servomoteur",
+      },
+    },
+    {
+      type: "list",
+      props: {
+        title: "Fonctionnement",
+        items: [
+          "Le clavier envoie chaque touche à l’Arduino",
+          "Le programme compare le code saisi au code secret",
+          "Un servomoteur déplace le verrou",
+          "Des LED et un buzzer donnent la réponse",
+          "Firmware écrit en C++",
+        ],
       },
     },
   ],

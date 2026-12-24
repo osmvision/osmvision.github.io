@@ -9,7 +9,7 @@ export default {
   videoBorder: false,
   source: "https://github.com/osmvision/rag-reranking",
   description:
-    "Une étude et une comparaison pratique des principaux modèles et architectures de reranking pour les pipelines RAG (Retrieval-Augmented Generation) en deux étapes.<br/><br/>Le projet explore comment les cross-encoders et les rerankers améliorent la qualité de la récupération avant d'envoyer le contexte à un LLM, avec des notes concrètes sur le compromis entre pertinence, latence et coût.",
+    "Un projet d’étude basé sur les notebooks open source d’Adam Łucek (ALucek/rag-reranking), que j’ai repris dans un fork.<br/><br/>Une étude et une comparaison pratique des principaux modèles et architectures de reranking pour les pipelines RAG (Retrieval-Augmented Generation) en deux étapes.<br/><br/>Le projet explore comment les cross-encoders et les rerankers améliorent la qualité de la récupération avant d'envoyer le contexte à un LLM, avec des notes concrètes sur le compromis entre pertinence, latence et coût.",
   components: [
     {
       type: "text",
