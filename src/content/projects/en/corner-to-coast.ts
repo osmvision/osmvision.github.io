@@ -10,7 +10,7 @@ export default {
   theme: "dark",
   tags: ["rust", "wasm", "three", "postgresql"],
   videoBorder: false,
-  live: "https://corner-to-coast.onrender.com",
+  live: "https://osmvision.github.io/corner-to-coast/",
   source: "https://github.com/osmvision/CORNER-TO-COAST",
   description:
     "A story-driven strategy game that runs in the browser, in English and French. It opens in January 1980 in a fictional American underworld: you start at sixteen with forty dollars and one street corner.<br/><br/>An active personal project, playable on phone and desktop.",

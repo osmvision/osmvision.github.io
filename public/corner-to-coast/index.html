@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Corner to Coast</title>
+    <meta name="description" content="A story-driven strategy game set in a fictional 1980s American underworld. Play in the browser, in English or French." />
+    <link rel="canonical" href="https://osmvision.github.io/corner-to-coast/" />
+    <meta property="og:title" content="Corner to Coast" />
+    <meta property="og:description" content="One corner. One crew. The whole map. A strategy game you play in the browser." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://osmvision.github.io/corner-to-coast/" />
+    <meta property="og:image" content="https://osmvision.github.io/corner-to-coast/cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#14110f" />
+    <noscript><meta http-equiv="refresh" content="0; url=https://corner-to-coast.onrender.com/" /></noscript>
+    <style>
+      * { box-sizing: border-box; margin: 0; }
+      body { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 24px 20px; background: #14110f; color: #f7f0e1; font-family: Georgia, "Times New Roman", serif; }
+      main { width: 100%; max-width: 640px; }
+      img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 3px solid #f7f0e1; }
+      h1 { margin-top: 24px; font-size: clamp(34px, 9vw, 52px); line-height: 1.05; }
+      p { margin-top: 12px; font-size: 18px; line-height: 1.5; }
+      a { display: inline-block; margin-top: 22px; padding: 14px 24px; background: #c8201c; color: #fff; font-size: 18px; font-weight: 700; text-decoration: none; }
+      a:focus-visible { outline: 3px solid #f7f0e1; outline-offset: 3px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="cover.jpg" width="1200" height="675" alt="Officer Hal Brody asks for a bribe" />
+      <h1>Corner to Coast</h1>
+      <p id="note" role="status">Opening the game. The first visit can take up to a minute.</p>
+      <a id="go" href="https://corner-to-coast.onrender.com/">Open it now</a>
+    </main>
+    <script>
+      // The game's server sleeps when nobody plays: wake it here, then go to the game.
+      const game = "https://corner-to-coast.onrender.com/";
+      const note = document.getElementById("note");
+      const go = document.getElementById("go");
+      const fr = (localStorage.getItem("portfolio-locale") || navigator.language || "").toLowerCase().startsWith("fr");
+      if (fr) {
+        document.documentElement.lang = "fr";
+        note.textContent = "Ouverture du jeu. La première visite peut prendre jusqu'à une minute.";
+        go.textContent = "Ouvrir maintenant";
+      }
+      const stop = new AbortController();
+      const timer = setTimeout(() => stop.abort(), 75000);
+      fetch(game + "healthz", { mode: "no-cors", cache: "no-store", signal: stop.signal })
+        .then(() => location.replace(game))
+        .catch(() => {
+          note.textContent = fr
+            ? "Le jeu met du temps à répondre. Réessaie avec le bouton."
+            : "The game is slow to answer. Try again with the button.";
+        })
+        .finally(() => clearTimeout(timer));
+    </script>
+  </body>
+</html>

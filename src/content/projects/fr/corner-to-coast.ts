@@ -10,7 +10,7 @@ export default {
   theme: "dark",
   tags: ["rust", "wasm", "three", "postgresql"],
   videoBorder: false,
-  live: "https://corner-to-coast.onrender.com",
+  live: "https://osmvision.github.io/corner-to-coast/",
   source: "https://github.com/osmvision/CORNER-TO-COAST",
   description:
     "Un jeu de stratégie narratif qui tourne dans le navigateur, en français et en anglais. Il s’ouvre en janvier 1980 dans une pègre américaine fictive : on commence à seize ans, avec quarante dollars et un coin de rue.<br/><br/>Un projet personnel en cours, jouable sur téléphone et sur ordinateur.",
